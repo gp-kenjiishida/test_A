@@ -1,14 +1,17 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { SearchBar } from './components/SearchBar.jsx';
 import { GenreFilter } from './components/GenreFilter.jsx';
 import { GameGrid } from './components/GameGrid.jsx';
 import { SearchHistory } from './components/SearchHistory.jsx';
 import { ErrorBoundary } from './components/ErrorBoundary.jsx';
+import { LoginPage } from './components/LoginPage.jsx';
 import { useSearch } from './hooks/useSearch.js';
-import { initStorage } from './storage/index.js';
+import { initStorage, getItem, removeItem } from './storage/index.js';
 import './App.css';
 
 function App() {
+  const [authed, setAuthed] = useState(() => getItem('authed', false) === true);
+
   useEffect(() => {
     initStorage();
   }, []);
@@ -27,7 +30,16 @@ function App() {
     totalCount,
   } = useSearch();
 
+  function handleLogout() {
+    removeItem('authed');
+    setAuthed(false);
+  }
+
   const isFiltered = query.trim().length > 0 || selectedGenres.size > 0;
+
+  if (!authed) {
+    return <LoginPage onLogin={() => setAuthed(true)} />;
+  }
 
   return (
     <div className="app">
@@ -58,6 +70,9 @@ function App() {
             日本語対応のSteamゲームを検索・探索
           </p>
         </div>
+        <button type="button" className="logout-button" onClick={handleLogout}>
+          ログアウト
+        </button>
       </header>
 
       <main className="app-main">
