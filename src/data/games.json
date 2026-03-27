@@ -1,0 +1,762 @@
+[
+  {
+    "appid": 570,
+    "name": "Dota 2",
+    "genres": ["Free to Play", "Strategy"],
+    "tags": ["MOBA", "Multiplayer", "Free to Play", "Strategy", "Team-Based"],
+    "price": "無料",
+    "releaseDate": "2013-07-09",
+    "description": "5対5のチーム対戦MOBAゲーム。100種類以上のヒーローから選択し、敵のAncientを破壊することが目標。戦略と連携が勝敗を左右する。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg"
+  },
+  {
+    "appid": 440,
+    "name": "Team Fortress 2",
+    "genres": ["Free to Play", "Action", "Shooter"],
+    "tags": ["Free to Play", "Shooter", "Multiplayer", "FPS", "Team-Based"],
+    "price": "無料",
+    "releaseDate": "2007-10-10",
+    "description": "9種類のキャラクターを操作するチーム対戦型FPS。コミカルなグラフィックと奥深いゲームプレイが特徴。長年愛され続けるクラシックタイトル。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/440/header.jpg"
+  },
+  {
+    "appid": 601150,
+    "name": "Devil May Cry 5",
+    "genres": ["Action"],
+    "tags": ["Action", "Hack and Slash", "Character Action Game", "Story Rich", "Great Soundtrack"],
+    "price": "¥3,520",
+    "releaseDate": "2019-03-08",
+    "description": "スタイリッシュアクションの金字塔。ネロ、ダンテ、Vの3キャラクターを駆使して悪魔を打ち倒せ。圧倒的なアクションと演出が魅力。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/601150/header.jpg"
+  },
+  {
+    "appid": 582010,
+    "name": "Monster Hunter: World",
+    "genres": ["Action", "RPG"],
+    "tags": ["Action RPG", "Co-op", "Hunting", "Open World", "Multiplayer"],
+    "price": "¥4,180",
+    "releaseDate": "2018-08-09",
+    "description": "生態系豊かな世界でモンスターを狩るアクションRPG。最大4人の協力プレイで大型モンスターに挑め。装備の強化と素材収集が醍醐味。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/582010/header.jpg"
+  },
+  {
+    "appid": 374320,
+    "name": "DARK SOULS III",
+    "genres": ["Action", "RPG"],
+    "tags": ["Souls-like", "Action RPG", "Dark Fantasy", "Difficult", "Atmospheric"],
+    "price": "¥4,180",
+    "releaseDate": "2016-04-12",
+    "description": "過酷な死にゲーとして知られるソウルシリーズの第3作。息を呑む世界観と緊張感あふれる戦闘システムが特徴。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/374320/header.jpg"
+  },
+  {
+    "appid": 814380,
+    "name": "Sekiro: Shadows Die Twice",
+    "genres": ["Action", "Adventure"],
+    "tags": ["Action", "Souls-like", "Difficult", "Ninja", "Feudal Japan"],
+    "price": "¥5,280",
+    "releaseDate": "2019-03-22",
+    "description": "戦国時代の日本を舞台にした忍者アクション。刀と義手忍具を駆使し、強敵に立ち向かう。弾きシステムを中心とした独特の戦闘。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/header.jpg"
+  },
+  {
+    "appid": 1158310,
+    "name": "Nioh 2",
+    "genres": ["Action", "RPG"],
+    "tags": ["Action RPG", "Souls-like", "Samurai", "Dark Fantasy", "Co-op"],
+    "price": "¥4,180",
+    "releaseDate": "2021-02-05",
+    "description": "戦国時代を舞台にした死にゲーアクションRPG。妖怪の力を取り込んだ主人公が歴史上の人物と共に戦う。豊富な武器種とビルド要素が魅力。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1158310/header.jpg"
+  },
+  {
+    "appid": 367520,
+    "name": "Hollow Knight",
+    "genres": ["Action", "Indie", "Adventure"],
+    "tags": ["Metroidvania", "Difficult", "Atmospheric", "Dark Fantasy", "2D Platformer"],
+    "price": "¥615",
+    "releaseDate": "2017-02-24",
+    "description": "美麗な手描きグラフィックのメトロイドヴァニア。広大な地下世界を探索し、秘密を解き明かせ。精緻なアクションと豊かな世界観が高評価。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/header.jpg"
+  },
+  {
+    "appid": 268910,
+    "name": "Cuphead",
+    "genres": ["Action", "Indie"],
+    "tags": ["Difficult", "2D Platformer", "Run and Gun", "Cartoon", "Boss Rush"],
+    "price": "¥2,050",
+    "releaseDate": "2017-09-29",
+    "description": "1930年代のアニメーション風グラフィックが特徴の高難易度アクション。ボス戦に特化した独自スタイルで挑め。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/268910/header.jpg"
+  },
+  {
+    "appid": 1145360,
+    "name": "Hades",
+    "genres": ["Action", "Indie", "RPG"],
+    "tags": ["Roguelite", "Hack and Slash", "Story Rich", "Great Soundtrack", "Greek Mythology"],
+    "price": "¥2,570",
+    "releaseDate": "2020-09-17",
+    "description": "ギリシャ神話を題材にしたローグライトアクション。冥界から脱出するザグレウスの物語。死ぬたびにストーリーが進む革新的な語り口。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/header.jpg"
+  },
+  {
+    "appid": 588650,
+    "name": "Dead Cells",
+    "genres": ["Action", "Indie"],
+    "tags": ["Roguelite", "Metroidvania", "Difficult", "2D Platformer", "Pixel Graphics"],
+    "price": "¥2,570",
+    "releaseDate": "2018-08-07",
+    "description": "ローグライトとメトロイドヴァニアを組み合わせたアクション。毎回異なるマップで高速戦闘を楽しめる。豊富な武器とビルドが特徴。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/588650/header.jpg"
+  },
+  {
+    "appid": 504230,
+    "name": "Celeste",
+    "genres": ["Action", "Indie", "Platformer"],
+    "tags": ["Platformer", "Difficult", "Pixel Graphics", "Story Rich", "Great Soundtrack"],
+    "price": "¥2,050",
+    "releaseDate": "2018-01-25",
+    "description": "山頂を目指す少女マデリンの感動的な物語。高難易度ながら親切な設計で誰でも楽しめる。心に響く音楽と精緻なプラットフォームアクション。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/504230/header.jpg"
+  },
+  {
+    "appid": 39210,
+    "name": "FINAL FANTASY XIV Online",
+    "genres": ["RPG", "Massively Multiplayer"],
+    "tags": ["MMORPG", "Fantasy", "Story Rich", "Co-op", "Online"],
+    "price": "¥4,180",
+    "releaseDate": "2014-04-14",
+    "description": "スクウェア・エニックスが贈る大規模オンラインRPG。圧倒的なストーリーと美麗なグラフィックで世界中のプレイヤーを魅了する名作MMORPG。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/39210/header.jpg"
+  },
+  {
+    "appid": 1113000,
+    "name": "Persona 4 Golden",
+    "genres": ["RPG"],
+    "tags": ["JRPG", "Anime", "Turn-Based", "Story Rich", "Dungeon Crawler"],
+    "price": "¥2,570",
+    "releaseDate": "2020-06-13",
+    "description": "稲羽市を舞台に繰り広げられる青春ミステリーRPG。仲間との絆を深めながら連続殺人事件の謎を解け。日本のJRPG名作がPC版で登場。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1113000/header.jpg"
+  },
+  {
+    "appid": 1245620,
+    "name": "ELDEN RING",
+    "genres": ["Action", "RPG"],
+    "tags": ["Souls-like", "Open World", "Dark Fantasy", "Action RPG", "Difficult"],
+    "price": "¥8,778",
+    "releaseDate": "2022-02-25",
+    "description": "フロム・ソフトウェアとジョージ・R・R・マーティンが贈るオープンワールドアクションRPG。広大な狭間の地を探索し、エルデンリングの謎に迫れ。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
+  },
+  {
+    "appid": 742120,
+    "name": "DRAGON QUEST XI S: Echoes of an Elusive Age",
+    "genres": ["RPG"],
+    "tags": ["JRPG", "Turn-Based", "Fantasy", "Story Rich", "Classic"],
+    "price": "¥7,678",
+    "releaseDate": "2020-12-04",
+    "description": "ドラゴンクエストシリーズ最新ナンバリングのPC版。伝勇者として旅に出る王道RPG。スーパーファミコン風モードも搭載し、往年のファンも楽しめる。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/742120/header.jpg"
+  },
+  {
+    "appid": 1365170,
+    "name": "Tales of Arise",
+    "genres": ["Action", "RPG"],
+    "tags": ["Action RPG", "JRPG", "Anime", "Story Rich", "Co-op"],
+    "price": "¥7,678",
+    "releaseDate": "2021-09-10",
+    "description": "テイルズオブシリーズの最新作。ダーナとレナ、2つの星の衝突を描く壮大なストーリー。爽快なアクション戦闘と美麗なグラフィック。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1365170/header.jpg"
+  },
+  {
+    "appid": 638970,
+    "name": "Yakuza 0",
+    "genres": ["Action", "Adventure"],
+    "tags": ["Beat 'em up", "Story Rich", "Crime", "Japanese", "Open World"],
+    "price": "¥2,050",
+    "releaseDate": "2018-08-01",
+    "description": "龍が如くシリーズのプレミアストーリー。1988年のバブル期を舞台に桐生一馬と真島吾朗の若き日を描く。ミニゲームと濃密なドラマが共存する傑作。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/638970/header.jpg"
+  },
+  {
+    "appid": 524220,
+    "name": "NieR:Automata",
+    "genres": ["Action", "RPG"],
+    "tags": ["Action RPG", "Hack and Slash", "Philosophical", "Story Rich", "Great Soundtrack"],
+    "price": "¥4,180",
+    "releaseDate": "2017-03-17",
+    "description": "ヨコオタロウ×白金スタジオによる衝撃のアクションRPG。機械生命体と戦うアンドロイドの物語。哲学的なテーマと多層的なストーリーが話題に。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/524220/header.jpg"
+  },
+  {
+    "appid": 1150690,
+    "name": "OMORI",
+    "genres": ["RPG", "Indie", "Adventure"],
+    "tags": ["Psychological Horror", "RPG", "Story Rich", "Dark Humor", "Pixel Graphics"],
+    "price": "¥1,520",
+    "releaseDate": "2020-12-25",
+    "description": "美しくも恐ろしい夢の世界を旅するターンベースRPG。深い心理描写と感動的なストーリーが話題。プレイヤーの心に長く残る体験。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1150690/header.jpg"
+  },
+  {
+    "appid": 391540,
+    "name": "Undertale",
+    "genres": ["RPG", "Indie"],
+    "tags": ["RPG", "Indie", "Pixel Graphics", "Story Rich", "Great Soundtrack"],
+    "price": "¥1,020",
+    "releaseDate": "2015-09-15",
+    "description": "モンスターの地下世界に迷い込んだ少女の物語。戦わずに全モンスターと友達になれる革新的なRPG。選択が物語を変える感動的な体験。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/391540/header.jpg"
+  },
+  {
+    "appid": 289070,
+    "name": "Sid Meier's Civilization VI",
+    "genres": ["Strategy"],
+    "tags": ["Turn-Based Strategy", "4X", "Historical", "Strategy", "Multiplayer"],
+    "price": "¥8,778",
+    "releaseDate": "2016-10-21",
+    "description": "人類文明を一から築き上げるターン制ストラテジーの最新作。外交、科学、文化、軍事など多彩な勝利条件でゲームのたびに異なる展開。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/289070/header.jpg"
+  },
+  {
+    "appid": 268500,
+    "name": "XCOM 2",
+    "genres": ["Strategy"],
+    "tags": ["Turn-Based Tactics", "Strategy", "Difficult", "Sci-fi", "Squad-Based"],
+    "price": "¥3,520",
+    "releaseDate": "2016-02-05",
+    "description": "宇宙人に支配された地球を解放するターン制タクティクスゲーム。部隊を育成しながら戦略的なミッションをこなす。高難易度でやりごたえ十分。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/268500/header.jpg"
+  },
+  {
+    "appid": 590380,
+    "name": "Into the Breach",
+    "genres": ["Strategy", "Indie"],
+    "tags": ["Turn-Based Tactics", "Strategy", "Robots", "Sci-fi", "Pixel Graphics"],
+    "price": "¥1,520",
+    "releaseDate": "2018-02-27",
+    "description": "精密に設計されたターン制タクティクスゲーム。巨大昆虫の侵略からコアを守れ。小さなマップに詰め込まれた奥深い戦略性。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/590380/header.jpg"
+  },
+  {
+    "appid": 646570,
+    "name": "Slay the Spire",
+    "genres": ["Strategy", "Indie", "RPG"],
+    "tags": ["Roguelite", "Card Game", "Deckbuilding", "Strategy", "Indie"],
+    "price": "¥2,570",
+    "releaseDate": "2019-01-23",
+    "description": "カードゲームとローグライクを組み合わせた唯一無二の戦略ゲーム。塔の頂上を目指しながらデッキを構築。シンプルながら奥深いゲームプレイ。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/646570/header.jpg"
+  },
+  {
+    "appid": 413150,
+    "name": "Stardew Valley",
+    "genres": ["Simulation", "Indie", "RPG"],
+    "tags": ["Farming Sim", "Relaxing", "Co-op", "Pixel Graphics", "Open World"],
+    "price": "¥1,520",
+    "releaseDate": "2016-02-26",
+    "description": "祖父の農場を引き継いで始まる農業シミュレーションRPG。農作、釣り、採掘、料理など多彩な活動で自分だけの農場を築こう。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg"
+  },
+  {
+    "appid": 493340,
+    "name": "Planet Coaster",
+    "genres": ["Simulation"],
+    "tags": ["Building", "Theme Park", "Sandbox", "Management", "Creative"],
+    "price": "¥5,280",
+    "releaseDate": "2016-11-17",
+    "description": "夢のテーマパークを建設・経営するシミュレーションゲーム。細かいカスタマイズでオリジナルのアトラクションを作り上げよう。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/493340/header.jpg"
+  },
+  {
+    "appid": 535930,
+    "name": "Two Point Hospital",
+    "genres": ["Simulation", "Strategy"],
+    "tags": ["Management", "Hospital", "Simulation", "Comedy", "Building"],
+    "price": "¥3,520",
+    "releaseDate": "2018-08-30",
+    "description": "病院経営シミュレーション。奇妙な病気を治し、患者を笑顔にしながら病院を経営しよう。ユーモアあふれるゲームデザインが特徴。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/535930/header.jpg"
+  },
+  {
+    "appid": 427520,
+    "name": "Factorio",
+    "genres": ["Simulation", "Strategy"],
+    "tags": ["Automation", "Building", "Resource Management", "Factory Building", "Multiplayer"],
+    "price": "¥3,520",
+    "releaseDate": "2020-08-14",
+    "description": "異星に不時着した技術者として工場を建設する自動化シミュレーション。資源採掘から生産ラインの最適化まで、終わりなき工場拡張が魅力。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/header.jpg"
+  },
+  {
+    "appid": 526870,
+    "name": "Satisfactory",
+    "genres": ["Simulation", "Adventure"],
+    "tags": ["Factory Building", "Open World", "Automation", "Co-op", "Building"],
+    "price": "¥3,520",
+    "releaseDate": "2020-09-01",
+    "description": "異星で工場を建設する3Dファクトリービルディングゲーム。広大なオープンワールドを探索しながら巨大な生産ラインを構築しよう。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/526870/header.jpg"
+  },
+  {
+    "appid": 294100,
+    "name": "RimWorld",
+    "genres": ["Simulation", "Strategy", "Indie"],
+    "tags": ["Colony Sim", "Survival", "Strategy", "Base Building", "Procedural Generation"],
+    "price": "¥5,280",
+    "releaseDate": "2018-10-17",
+    "description": "辺境の星に不時着したコロニーを管理するサバイバルシミュレーション。AIストーリーテラーが毎回異なる試練を与える唯一無二の体験。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/294100/header.jpg"
+  },
+  {
+    "appid": 1850570,
+    "name": "DEATH STRANDING DIRECTOR'S CUT",
+    "genres": ["Action", "Adventure"],
+    "tags": ["Walking Simulator", "Story Rich", "Open World", "Sci-fi", "Post-apocalyptic"],
+    "price": "¥5,280",
+    "releaseDate": "2022-03-30",
+    "description": "小島秀夫の最新作。分断されたアメリカを繋ぐ配達員サムの物語。独特のゲームプレイとマルチプレイヤー要素で全世界で話題となった。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1850570/header.jpg"
+  },
+  {
+    "appid": 319630,
+    "name": "Life is Strange",
+    "genres": ["Adventure"],
+    "tags": ["Interactive Fiction", "Story Rich", "Choices Matter", "Drama", "Mystery"],
+    "price": "¥1,520",
+    "releaseDate": "2015-01-30",
+    "description": "時間を操る力を得た少女マックスの物語。選択によって変わるストーリーと感動的な青春ドラマ。アドベンチャーゲームの新定番。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/319630/header.jpg"
+  },
+  {
+    "appid": 632470,
+    "name": "Disco Elysium - The Final Cut",
+    "genres": ["RPG", "Adventure"],
+    "tags": ["RPG", "Detective", "Philosophical", "Story Rich", "Open World"],
+    "price": "¥4,180",
+    "releaseDate": "2021-03-30",
+    "description": "記憶喪失の刑事が謎の殺人事件を追うRPG。膨大なテキストと選択肢で世界が動く。政治・哲学・文学が交差する唯一無二の体験。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/632470/header.jpg"
+  },
+  {
+    "appid": 948740,
+    "name": "AI: THE SOMNIUM FILES",
+    "genres": ["Adventure"],
+    "tags": ["Visual Novel", "Mystery", "Detective", "Story Rich", "Anime"],
+    "price": "¥4,180",
+    "releaseDate": "2019-09-17",
+    "description": "近未来の日本を舞台にしたSFミステリーアドベンチャー。刑事伊達航が夢の世界「ソムニウム」に潜入して事件の謎を解く。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/948740/header.jpg"
+  },
+  {
+    "appid": 375670,
+    "name": "STEINS;GATE",
+    "genres": ["Adventure"],
+    "tags": ["Visual Novel", "Sci-fi", "Story Rich", "Anime", "Time Travel"],
+    "price": "¥2,570",
+    "releaseDate": "2016-09-09",
+    "description": "タイムトラベルをテーマにしたSFビジュアルノベル。秋葉原を舞台に岡部倫太郎率いるラボメンたちの過去改変実験が描かれる名作。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/375670/header.jpg"
+  },
+  {
+    "appid": 413410,
+    "name": "Danganronpa: Trigger Happy Havoc",
+    "genres": ["Adventure"],
+    "tags": ["Visual Novel", "Mystery", "Anime", "Psychological Horror", "Story Rich"],
+    "price": "¥2,570",
+    "releaseDate": "2016-02-18",
+    "description": "学園に閉じ込められた学生たちが繰り広げる希望と絶望の学級裁判。独自のシステムが人気のミステリービジュアルノベル。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/413410/header.jpg"
+  },
+  {
+    "appid": 1446780,
+    "name": "Monster Hunter Rise",
+    "genres": ["Action", "RPG"],
+    "tags": ["Hunting", "Action RPG", "Co-op", "Japanese", "Open World"],
+    "price": "¥4,180",
+    "releaseDate": "2022-01-12",
+    "description": "カムラの里を舞台にしたモンスターハンターシリーズ最新作。翔蟲アクションで縦横無尽に動き回るスタイリッシュな狩猟を体験せよ。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1446780/header.jpg"
+  },
+  {
+    "appid": 1172470,
+    "name": "Apex Legends",
+    "genres": ["Free to Play", "Action", "Shooter"],
+    "tags": ["Battle Royale", "Free to Play", "Multiplayer", "FPS", "Team-Based"],
+    "price": "無料",
+    "releaseDate": "2020-11-04",
+    "description": "レジェンド（ヒーロー）を選択してチームを組むバトルロイヤル。個性豊かなキャラクターのアビリティを活用したチーム戦術が醍醐味。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg"
+  },
+  {
+    "appid": 548430,
+    "name": "Deep Rock Galactic",
+    "genres": ["Action", "Indie"],
+    "tags": ["Co-op", "FPS", "Mining", "Team-Based", "Multiplayer"],
+    "price": "¥3,520",
+    "releaseDate": "2020-05-13",
+    "description": "異星の洞窟を採掘する宇宙ドワーフたちの協力FPS。最大4人で洞窟を探索・採掘しながら虫の大群と戦う。プロシージャル生成のマップで毎回新鮮。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/548430/header.jpg"
+  },
+  {
+    "appid": 397540,
+    "name": "Borderlands 3",
+    "genres": ["Action", "Shooter", "RPG"],
+    "tags": ["Looter Shooter", "Co-op", "FPS", "Open World", "Sci-fi"],
+    "price": "¥5,280",
+    "releaseDate": "2020-03-13",
+    "description": "セルシェーディングのヴォルト・ハンターがパンドラを駆けるルーターシューター。膨大な武器とコミカルなストーリーが魅力の大人気シリーズ最新作。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/397540/header.jpg"
+  },
+  {
+    "appid": 1237970,
+    "name": "Titanfall 2",
+    "genres": ["Action", "Shooter"],
+    "tags": ["FPS", "Mech", "Multiplayer", "Parkour", "Sci-fi"],
+    "price": "¥2,050",
+    "releaseDate": "2016-10-28",
+    "description": "パイロットとタイタン（巨大ロボット）を操る爽快FPS。高速パルクールと重量感あるメック戦闘が共存。評価の高いシングルキャンペーンも必見。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1237970/header.jpg"
+  },
+  {
+    "appid": 1196590,
+    "name": "Resident Evil Village",
+    "genres": ["Action", "Horror"],
+    "tags": ["Survival Horror", "Action", "First-Person", "Story Rich", "Atmospheric"],
+    "price": "¥7,678",
+    "releaseDate": "2021-05-07",
+    "description": "バイオハザードシリーズ最新作。霧に包まれた村を舞台に主人公イーサンが娘を取り戻すために戦うサバイバルホラー。圧倒的なボスキャラクターが話題。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/header.jpg"
+  },
+  {
+    "appid": 739630,
+    "name": "Phasmophobia",
+    "genres": ["Indie", "Horror"],
+    "tags": ["Co-op", "Horror", "Psychological Horror", "Multiplayer", "Atmospheric"],
+    "price": "¥1,520",
+    "releaseDate": "2020-09-18",
+    "description": "最大4人で幽霊調査に挑む協力ホラーゲーム。証拠を集めて幽霊の種類を特定せよ。VRにも対応しており臨場感は抜群。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/739630/header.jpg"
+  },
+  {
+    "appid": 424840,
+    "name": "Little Nightmares",
+    "genres": ["Adventure", "Indie", "Horror"],
+    "tags": ["Horror", "Atmospheric", "Puzzle Platformer", "Dark", "Story Rich"],
+    "price": "¥1,520",
+    "releaseDate": "2017-04-28",
+    "description": "小さな少女シックスが巨大な「ロウ」から脱出する恐怖のパズルアドベンチャー。歪んだ世界観と不気味な生き物が織りなすダークな体験。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/424840/header.jpg"
+  },
+  {
+    "appid": 57300,
+    "name": "Amnesia: The Dark Descent",
+    "genres": ["Horror", "Adventure", "Indie"],
+    "tags": ["Survival Horror", "Atmospheric", "First-Person", "Puzzle", "Dark"],
+    "price": "¥2,050",
+    "releaseDate": "2010-09-08",
+    "description": "記憶を失った男が謎の城を探索するサバイバルホラー。戦闘なし、隠れるのみの恐怖体験。ホラーゲームの金字塔として語り継がれる名作。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/57300/header.jpg"
+  },
+  {
+    "appid": 2108330,
+    "name": "F1 23",
+    "genres": ["Sports", "Racing", "Simulation"],
+    "tags": ["Racing", "Formula Racing", "Sports", "Simulation", "Multiplayer"],
+    "price": "¥8,778",
+    "releaseDate": "2023-06-16",
+    "description": "公式F1レーシングゲームの最新作。リアルなドライビング体験とキャリアモードで本物のF1ドライバー気分を味わえる。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/2108330/header.jpg"
+  },
+  {
+    "appid": 252950,
+    "name": "Rocket League",
+    "genres": ["Sports", "Action", "Free to Play"],
+    "tags": ["Sports", "Soccer", "Cars", "Multiplayer", "Competitive"],
+    "price": "無料",
+    "releaseDate": "2015-07-07",
+    "description": "ロケット推進の車でサッカーをする唯一無二のスポーツゲーム。シンプルなルールに奥深いメカニクスが詰まった競技性の高いタイトル。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/252950/header.jpg"
+  },
+  {
+    "appid": 620,
+    "name": "Portal 2",
+    "genres": ["Action", "Puzzle"],
+    "tags": ["Puzzle", "Co-op", "Sci-fi", "First-Person", "Comedy"],
+    "price": "¥2,050",
+    "releaseDate": "2011-04-19",
+    "description": "ポータルガンを使った革新的なパズルゲームの続編。協力プレイにも対応し、友人と一緒に謎を解く体験は格別。歴代最高のパズルゲームの一つ。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/620/header.jpg"
+  },
+  {
+    "appid": 210970,
+    "name": "The Witness",
+    "genres": ["Adventure", "Indie", "Puzzle"],
+    "tags": ["Puzzle", "Open World", "Atmospheric", "Exploration", "Mystery"],
+    "price": "¥3,520",
+    "releaseDate": "2016-01-26",
+    "description": "不思議な島に一人取り残されたパズルアドベンチャー。700以上のパネルパズルが点在する島を自由に探索。謎が謎を呼ぶ深い構造。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/210970/header.jpg"
+  },
+  {
+    "appid": 653530,
+    "name": "Return of the Obra Dinn",
+    "genres": ["Adventure", "Indie"],
+    "tags": ["Mystery", "Puzzle", "Detective", "Historical", "Story Rich"],
+    "price": "¥2,050",
+    "releaseDate": "2018-10-18",
+    "description": "19世紀の幽霊船に乗り込み乗組員の死因を究明するパズルアドベンチャー。独自のモノクロアートスタイルと論理パズルが高評価。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/653530/header.jpg"
+  },
+  {
+    "appid": 105600,
+    "name": "Terraria",
+    "genres": ["Action", "Adventure", "Indie"],
+    "tags": ["2D", "Sandbox", "Survival", "Building", "Multiplayer"],
+    "price": "¥1,020",
+    "releaseDate": "2011-05-16",
+    "description": "2Dサンドボックスアクションアドベンチャー。建築から探索、ボス討伐まで何でもできる自由度が魅力。コンテンツの豊富さはSteamトップクラス。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/header.jpg"
+  },
+  {
+    "appid": 264710,
+    "name": "Subnautica",
+    "genres": ["Adventure", "Indie"],
+    "tags": ["Survival", "Open World", "Exploration", "Underwater", "Sci-fi"],
+    "price": "¥2,570",
+    "releaseDate": "2018-01-23",
+    "description": "海洋惑星に不時着した宇宙船乗組員のサバイバル。深海を探索し、素材を収集して脱出を目指す。美麗な海中ワールドと緊張感が魅力。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/264710/header.jpg"
+  },
+  {
+    "appid": 892970,
+    "name": "Valheim",
+    "genres": ["Action", "Adventure", "Indie"],
+    "tags": ["Survival", "Co-op", "Open World", "Crafting", "Viking"],
+    "price": "¥2,050",
+    "releaseDate": "2021-02-02",
+    "description": "北欧神話の世界を舞台にしたバイキングサバイバルゲーム。仲間と共に広大なオープンワールドを探索し、強力なボスに挑め。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/892970/header.jpg"
+  },
+  {
+    "appid": 945360,
+    "name": "Among Us",
+    "genres": ["Casual", "Indie"],
+    "tags": ["Social Deduction", "Multiplayer", "Online Co-Op", "Party Game", "Indie"],
+    "price": "¥520",
+    "releaseDate": "2018-11-16",
+    "description": "宇宙船に紛れ込んだインポスターを見つけ出すソーシャル推理ゲーム。議論と投票で仲間を排除するインポスターを特定せよ。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/945360/header.jpg"
+  },
+  {
+    "appid": 1097150,
+    "name": "Fall Guys",
+    "genres": ["Casual", "Action", "Free to Play"],
+    "tags": ["Battle Royale", "Party Game", "Colorful", "Multiplayer", "Free to Play"],
+    "price": "無料",
+    "releaseDate": "2020-08-04",
+    "description": "最大60人が可愛いキャラクターで様々なミニゲームに挑むバトルロイヤルパーティーゲーム。カラフルな世界と爆笑ゲームプレイが魅力。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1097150/header.jpg"
+  },
+  {
+    "appid": 972660,
+    "name": "Spiritfarer",
+    "genres": ["Adventure", "Indie", "Simulation"],
+    "tags": ["Indie", "Management", "Emotional", "Story Rich", "2D Platformer"],
+    "price": "¥2,570",
+    "releaseDate": "2020-08-18",
+    "description": "霊魂たちを天国に送り届ける船長ステラの感動的な旅。友情と別れを描くコージーマネジメントゲーム。プレイした人が口を揃えて泣けると評判。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/972660/header.jpg"
+  },
+  {
+    "appid": 1364780,
+    "name": "Street Fighter 6",
+    "genres": ["Action", "Fighting"],
+    "tags": ["Fighting", "Multiplayer", "Competitive", "Local Multiplayer", "Anime"],
+    "price": "¥7,678",
+    "releaseDate": "2023-06-02",
+    "description": "カプコンの格闘ゲームシリーズ最新作。ドライブシステムを中心とした新しい戦闘システムと豊富なコンテンツで格ゲー入門にも最適。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1364780/header.jpg"
+  },
+  {
+    "appid": 1097793,
+    "name": "Guilty Gear -Strive-",
+    "genres": ["Action", "Fighting"],
+    "tags": ["Fighting", "Anime", "Multiplayer", "Competitive", "Great Soundtrack"],
+    "price": "¥5,280",
+    "releaseDate": "2021-06-11",
+    "description": "アーク・システムワークスの3Dグラフィック格闘ゲーム。圧倒的なビジュアルと重低音ギターサウンドが特徴。格闘ゲームの新世代を切り開く作品。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1097793/header.jpg"
+  },
+  {
+    "appid": 389730,
+    "name": "TEKKEN 7",
+    "genres": ["Action", "Fighting"],
+    "tags": ["Fighting", "Multiplayer", "Competitive", "3D Fighter", "Local Multiplayer"],
+    "price": "¥5,280",
+    "releaseDate": "2017-06-02",
+    "description": "鉄拳シリーズのナンバリング最新作。三島家の因縁を描くストーリーと豊富なキャラクターで世界中にファンを持つ3D格闘ゲーム。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/389730/header.jpg"
+  },
+  {
+    "appid": 1971870,
+    "name": "Genshin Impact",
+    "genres": ["Free to Play", "Action", "RPG"],
+    "tags": ["Free to Play", "Anime", "Open World", "Action RPG", "Gacha"],
+    "price": "無料",
+    "releaseDate": "2021-06-09",
+    "description": "テイワットを舞台にしたオープンワールドアクションRPG。個性豊かなキャラクターを育て、美麗なグラフィックの世界を冒険しよう。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1971870/header.jpg"
+  },
+  {
+    "appid": 238960,
+    "name": "Path of Exile",
+    "genres": ["Free to Play", "Action", "RPG"],
+    "tags": ["Free to Play", "Hack and Slash", "Action RPG", "Dark Fantasy", "Difficult"],
+    "price": "無料",
+    "releaseDate": "2013-10-23",
+    "description": "グリムウォルドに流刑された亡命者の復讐を描くダークファンタジーARPG。複雑なパッシブツリーと豊富なビルドで飽きの来ないハクスラ体験。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/238960/header.jpg"
+  },
+  {
+    "appid": 230410,
+    "name": "Warframe",
+    "genres": ["Free to Play", "Action", "Shooter"],
+    "tags": ["Free to Play", "Third-Person Shooter", "Co-op", "Looter Shooter", "Sci-fi"],
+    "price": "無料",
+    "releaseDate": "2013-03-25",
+    "description": "宇宙を舞台にした無料のアクションTPS。テンノと呼ばれる戦士がウォーフレームという強化スーツを纏い宇宙の敵と戦う。豊富なカスタマイズが魅力。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/230410/header.jpg"
+  },
+  {
+    "appid": 1321890,
+    "name": "Sword Art Online Alicization Lycoris",
+    "genres": ["RPG", "Action"],
+    "tags": ["Action RPG", "Anime", "JRPG", "Story Rich", "Co-op"],
+    "price": "¥7,678",
+    "releaseDate": "2020-07-10",
+    "description": "ソードアート・オンラインのアリシゼーション編をゲーム化。キリトとアリスが共に戦う本格アクションRPG。アニメファン必見のストーリー展開。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1321890/header.jpg"
+  },
+  {
+    "appid": 429660,
+    "name": "Tales of Berseria",
+    "genres": ["Action", "RPG"],
+    "tags": ["Action RPG", "JRPG", "Anime", "Story Rich", "Fantasy"],
+    "price": "¥5,280",
+    "releaseDate": "2017-01-27",
+    "description": "復讐を誓ったヴェルベット・クロウを主人公に据えたテイルズオブシリーズ。感情豊かなキャラクターと重厚なストーリーが特徴の高評価JRPG。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/429660/header.jpg"
+  },
+  {
+    "appid": 1284210,
+    "name": "SCARLET NEXUS",
+    "genres": ["Action", "RPG"],
+    "tags": ["Action RPG", "Anime", "Story Rich", "Hack and Slash", "Sci-fi"],
+    "price": "¥7,678",
+    "releaseDate": "2021-06-25",
+    "description": "超脳力で戦う「ブレインパンク」アクションRPG。念動力を駆使した爽快な戦闘と二つのストーリーを持つ独自のゲームデザイン。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1284210/header.jpg"
+  },
+  {
+    "appid": 1259420,
+    "name": "Hatsune Miku: Project DIVA Mega Mix+",
+    "genres": ["Casual"],
+    "tags": ["Rhythm", "Music", "Anime", "Vocaloid", "Japanese"],
+    "price": "¥4,180",
+    "releaseDate": "2022-09-27",
+    "description": "初音ミクのリズムゲーム最新作。200曲以上の楽曲と美麗なMVで楽しむ音楽ゲームの決定版。豊富なカスタマイズも魅力。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1259420/header.jpg"
+  },
+  {
+    "appid": 730,
+    "name": "Counter-Strike 2",
+    "genres": ["Free to Play", "Action", "Shooter"],
+    "tags": ["FPS", "Tactical", "Competitive", "Multiplayer", "Free to Play"],
+    "price": "無料",
+    "releaseDate": "2023-09-27",
+    "description": "世界で最も有名な競技FPSの最新バージョン。テロリストと対テロ部隊に分かれて戦う戦術シューター。精密なエイム力が求められる競技ゲーム。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg"
+  },
+  {
+    "appid": 1091500,
+    "name": "Cyberpunk 2077",
+    "genres": ["Action", "RPG"],
+    "tags": ["Open World", "RPG", "Cyberpunk", "Story Rich", "First-Person"],
+    "price": "¥7,678",
+    "releaseDate": "2020-12-10",
+    "description": "未来都市ナイトシティを舞台にしたオープンワールドRPG。キアヌ・リーブス演じるジョニー・シルバーハンドとの奇妙な共存を描く。大規模アップデートで評価大幅向上。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
+  },
+  {
+    "appid": 1086940,
+    "name": "Baldur's Gate 3",
+    "genres": ["RPG", "Adventure"],
+    "tags": ["RPG", "Turn-Based", "Co-op", "Fantasy", "Story Rich"],
+    "price": "¥8,778",
+    "releaseDate": "2023-08-03",
+    "description": "D&Dルールに基づいた王道ファンタジーRPGの最高傑作。豊富な選択肢と分岐するストーリー、4人協力プレイでRPGの新標準を打ち立てた。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg"
+  },
+  {
+    "appid": 322330,
+    "name": "Don't Starve Together",
+    "genres": ["Action", "Indie"],
+    "tags": ["Survival", "Co-op", "Multiplayer", "Roguelite", "Gothic"],
+    "price": "¥615",
+    "releaseDate": "2016-04-21",
+    "description": "不思議な世界でサバイバルする協力ゲーム。食料・精神・体力を管理しながら過酷な環境を生き抜け。独特のゴシックアートが魅力。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/322330/header.jpg"
+  },
+  {
+    "appid": 252490,
+    "name": "Rust",
+    "genres": ["Action", "Indie"],
+    "tags": ["Survival", "Multiplayer", "Open World", "Crafting", "Base Building"],
+    "price": "¥4,180",
+    "releaseDate": "2018-02-08",
+    "description": "荒廃した世界で生き残るサバイバルゲーム。資源を集め拠点を築き他プレイヤーと戦え。過酷な世界で繰り広げられる予測不能なドラマ。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/252490/header.jpg"
+  },
+  {
+    "appid": 252730,
+    "name": "Dying Light",
+    "genres": ["Action", "Adventure"],
+    "tags": ["Parkour", "Survival Horror", "Open World", "Co-op", "Zombies"],
+    "price": "¥3,520",
+    "releaseDate": "2015-01-27",
+    "description": "パルクールと生存を組み合わせたゾンビ世界のオープンワールドゲーム。昼夜で変化する脅威と迫力あるパルクールアクションが特徴。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/252730/header.jpg"
+  },
+  {
+    "appid": 49520,
+    "name": "Borderlands 2",
+    "genres": ["Action", "Shooter", "RPG"],
+    "tags": ["Looter Shooter", "Co-op", "FPS", "Sci-fi", "Comedy"],
+    "price": "¥3,520",
+    "releaseDate": "2012-09-18",
+    "description": "ハンサムジャックを倒すためにパンドラを旅するルーターシューター。個性的なキャラクターとコミカルなセリフ、膨大な武器が楽しい人気シリーズ第2弾。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/49520/header.jpg"
+  },
+  {
+    "appid": 249050,
+    "name": "Dungeon of the Endless",
+    "genres": ["Strategy", "Indie", "RPG"],
+    "tags": ["Tower Defense", "Roguelite", "Strategy", "Co-op", "Pixel Graphics"],
+    "price": "¥1,520",
+    "releaseDate": "2014-10-27",
+    "description": "タワーディフェンスとローグライクを組み合わせた戦略ゲーム。宇宙船の乗組員を率いて地下ダンジョンを脱出せよ。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/249050/header.jpg"
+  },
+  {
+    "appid": 1203220,
+    "name": "NARAKA: BLADEPOINT",
+    "genres": ["Action"],
+    "tags": ["Battle Royale", "Multiplayer", "Action", "Melee", "Asian"],
+    "price": "¥2,570",
+    "releaseDate": "2021-08-12",
+    "description": "東アジアの武侠世界を舞台にした近接戦闘バトルロイヤル。縦横無尽な移動とスタイリッシュな近接バトルが特徴の個性的な作品。",
+    "headerImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203220/header.jpg"
+  }
+]
